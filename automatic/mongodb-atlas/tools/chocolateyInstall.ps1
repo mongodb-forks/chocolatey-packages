@@ -1,5 +1,5 @@
-﻿$url         = 'https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.1/mongodb-atlas-cli_1.60.1_windows_x86_64.msi'
-$checksum    = '279f642ae21396af189c4f0f94e99da8d9e42e1fe3a3b2848a6e1b64f91f3e82'
+﻿$url         = 'https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_windows_x86_64.msi'
+$checksum    = 'a90e188abe5bd530d15c44870d66b9f335e6623340c5c6cd9f39b60212c6513f'
 
 $ErrorActionPreference = 'Stop';
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
